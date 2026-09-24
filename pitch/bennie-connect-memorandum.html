@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bennie Connect — Investment &amp; Partnership Memorandum</title>
+<style>
+@page { size: A4; margin: 0; }
+*{ margin:0; padding:0; box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+
+:root{
+  --green:#135D39; --green-deep:#0E3524; --green-darker:#09241A;
+  --gold:#E7A13C; --ink:#1A2421; --cream:#FAF8F5; --cream-2:#F2EDE5; --muted:#4E5D55;
+}
+html,body{ background:#fff; font-family:"Inter",sans-serif; color:var(--ink); }
+
+.page{
+  width:210mm; height:297mm; position:relative; overflow:hidden;
+  page-break-after:always; break-after:page;
+  background:var(--cream); padding:20mm 20mm 18mm 20mm;
+  display:flex; flex-direction:column;
+}
+.page:last-child{ page-break-after:auto; }
+.page.dark{ background:var(--green-deep); color:var(--cream); }
+.page.darker{ background:var(--green-darker); color:var(--cream); }
+
+/* running head / foot */
+.rh{
+  position:absolute; top:11mm; left:20mm; right:20mm;
+  display:flex; justify-content:space-between; align-items:center;
+  font-size:6.8pt; letter-spacing:.17em; text-transform:uppercase; font-weight:700;
+  color:rgba(26,36,33,.3); padding-bottom:3mm; border-bottom:.5pt solid rgba(19,93,57,.16);
+}
+.rf{
+  position:absolute; bottom:11mm; left:20mm; right:20mm;
+  display:flex; justify-content:space-between; align-items:center;
+  font-size:6.8pt; letter-spacing:.15em; text-transform:uppercase; font-weight:700;
+  color:rgba(26,36,33,.3);
+}
+.rf .pn{ font-family:"JetBrains Mono",monospace; letter-spacing:.05em; }
+.dark .rh,.darker .rh{ color:rgba(250,248,245,.34); border-bottom-color:rgba(231,161,60,.22); }
+.dark .rf,.darker .rf{ color:rgba(250,248,245,.34); }
+
+.wrap{ flex:1; padding-top:6mm; }
+
+/* type */
+.sec{
+  font-family:"JetBrains Mono",monospace; font-size:7.6pt; font-weight:700;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:3mm;
+}
+h1{ font-family:"Space Grotesk",sans-serif; font-size:26pt; line-height:1.14; font-weight:700; letter-spacing:-.02em; margin-bottom:5mm; }
+h2{ font-family:"Space Grotesk",sans-serif; font-size:17pt; line-height:1.2; font-weight:700; letter-spacing:-.015em; margin-bottom:4mm; }
+h3{ font-family:"Space Grotesk",sans-serif; font-size:11pt; line-height:1.25; font-weight:600; color:var(--green); margin-bottom:2mm; }
+.dark h3,.darker h3{ color:var(--gold); }
+p{ font-size:10.2pt; line-height:1.65; color:var(--muted); margin-bottom:3.6mm; text-align:justify; }
+.dark p,.darker p{ color:rgba(250,248,245,.78); }
+p:last-child{ margin-bottom:0; }
+strong{ color:var(--ink); font-weight:600; }
+.dark strong,.darker strong{ color:var(--cream); }
+em{ font-style:normal; color:var(--green); font-weight:600; }
+.dark em,.darker em{ color:var(--gold); }
+.g{ color:var(--gold); }
+.lead{ font-size:11.6pt; line-height:1.6; color:var(--ink); font-weight:500; text-align:left; }
+.dark .lead,.darker .lead{ color:var(--cream); }
+
+.pull{
+  border-left:2.5pt solid var(--gold); padding:1mm 0 1mm 6mm; margin:6mm 0;
+}
+.pull .t{ font-family:"Space Grotesk",sans-serif; font-size:13.5pt; line-height:1.28; font-weight:600; letter-spacing:-.012em; color:var(--ink); }
+.dark .pull .t,.darker .pull .t{ color:var(--cream); }
+
+hr{ border:none; border-top:.5pt solid rgba(19,93,57,.18); margin:6mm 0; }
+
+/* cover */
+.cover{ justify-content:center; }
+.cover .mk{ font-family:"Space Grotesk",sans-serif; font-size:8.5pt; font-weight:700; letter-spacing:.44em; text-transform:uppercase; color:var(--gold); margin-bottom:8mm; }
+.cover h1{ font-size:40pt; line-height:1.0; letter-spacing:-.03em; color:var(--cream); margin-bottom:0; }
+.cover .sub{ font-family:"Space Grotesk",sans-serif; font-size:15pt; color:rgba(250,248,245,.6); margin-top:5mm; }
+.cover .rule{ width:32mm; height:2.5pt; background:var(--gold); margin:9mm 0 7mm; }
+.cover .desc{ font-size:10.8pt; line-height:1.6; color:rgba(250,248,245,.74); max-width:120mm; text-align:left; }
+.cover .btm{ position:absolute; left:20mm; right:20mm; bottom:20mm; }
+.cover .btm .ttl{ font-family:"Space Grotesk",sans-serif; font-size:11pt; font-weight:600; color:var(--cream); margin-bottom:2mm; }
+.cover .btm .dt{ font-size:7.6pt; letter-spacing:.16em; text-transform:uppercase; font-weight:700; color:rgba(250,248,245,.4); }
+.rings{ position:absolute; right:-40mm; bottom:-70mm; width:190mm; height:190mm; border-radius:50%; border:.75pt solid rgba(231,161,60,.16); }
+.rings::before{ content:""; position:absolute; inset:32mm; border-radius:50%; border:.75pt solid rgba(231,161,60,.13); }
+.rings::after{ content:""; position:absolute; inset:64mm; border-radius:50%; border:.75pt solid rgba(231,161,60,.1); }
+
+/* contents */
+.toc{ display:flex; flex-direction:column; gap:0; margin-top:2mm; }
+.toc a, .toc div.ti{
+  display:flex; align-items:baseline; gap:3mm; padding:2.6mm 0;
+  border-bottom:.5pt solid rgba(19,93,57,.12); text-decoration:none; color:var(--ink);
+}
+.toc .tn{ font-family:"JetBrains Mono",monospace; font-size:8pt; font-weight:700; color:var(--gold); width:9mm; flex:0 0 auto; }
+.toc .tt{ font-size:10pt; font-weight:500; flex:1; }
+.toc .tp{ font-family:"JetBrains Mono",monospace; font-size:8.4pt; font-weight:600; color:rgba(26,36,33,.4); }
+
+/* cards + grids */
+.grid{ display:grid; gap:5mm; }
+.g2{ grid-template-columns:1fr 1fr; }
+.g3{ grid-template-columns:repeat(3,1fr); }
+.card{ background:#fff; border:.5pt solid rgba(19,93,57,.15); border-top:2pt solid var(--green); border-radius:2.5mm; padding:5mm 5.5mm; }
+.dark .card,.darker .card{ background:rgba(255,255,255,.055); border:.5pt solid rgba(231,161,60,.22); border-top:2pt solid var(--gold); }
+.card p{ font-size:9.2pt; line-height:1.55; text-align:left; }
+.card h3{ font-size:10.2pt; }
+
+/* numbered */
+.nl{ display:flex; flex-direction:column; gap:4mm; margin:5mm 0; }
+.nr{ display:flex; gap:5mm; align-items:flex-start; }
+.nr .n{ font-family:"JetBrains Mono",monospace; font-size:8.6pt; font-weight:700; color:var(--gold); flex:0 0 auto; width:7mm; padding-top:.7mm; }
+.nr .t{ font-size:10pt; line-height:1.6; color:var(--muted); text-align:left; }
+.dark .nr .t,.darker .nr .t{ color:rgba(250,248,245,.78); }
+.nr .t b{ color:var(--ink); font-weight:600; }
+.dark .nr .t b,.darker .nr .t b{ color:var(--cream); }
+
+/* stats */
+.sts{ display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; margin:6mm 0; }
+.st .v{ font-family:"Space Grotesk",sans-serif; font-size:27pt; font-weight:700; color:var(--green); letter-spacing:-.03em; line-height:1; }
+.dark .st .v,.darker .st .v{ color:var(--gold); }
+.st .k{ font-size:8.2pt; line-height:1.5; color:var(--muted); margin-top:2.5mm; }
+.dark .st .k,.darker .st .k{ color:rgba(250,248,245,.68); }
+
+/* table */
+table{ width:100%; border-collapse:collapse; margin:4mm 0; }
+th{ text-align:left; font-size:7pt; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--green); padding:0 0 2.4mm; border-bottom:1pt solid rgba(19,93,57,.26); }
+.dark th,.darker th{ color:var(--gold); border-bottom-color:rgba(231,161,60,.3); }
+td{ padding:3.2mm 0; border-bottom:.5pt solid rgba(19,93,57,.1); font-size:9.4pt; line-height:1.5; vertical-align:top; color:var(--muted); }
+.dark td,.darker td{ border-bottom-color:rgba(250,248,245,.12); color:rgba(250,248,245,.76); }
+td.lbl{ font-weight:600; color:var(--ink); width:44mm; padding-right:5mm; }
+.dark td.lbl,.darker td.lbl{ color:var(--cream); }
+td.num{ font-family:"JetBrains Mono",monospace; font-size:8.6pt; font-weight:600; color:var(--green); text-align:right; width:30mm; white-space:nowrap; }
+.dark td.num,.darker td.num{ color:var(--gold); }
+
+/* pills */
+.pills{ display:flex; flex-wrap:wrap; gap:2mm; margin-top:2.5mm; }
+.pill{ font-size:8pt; font-weight:600; padding:1.3mm 3.2mm; border-radius:99px; background:rgba(19,93,57,.075); color:var(--green); border:.5pt solid rgba(19,93,57,.18); }
+.dark .pill,.darker .pill{ background:rgba(231,161,60,.1); color:var(--gold); border-color:rgba(231,161,60,.28); }
+
+.note{ font-size:7.8pt; line-height:1.55; color:rgba(26,36,33,.5); border-left:1.5pt solid rgba(231,161,60,.6); padding-left:4mm; margin-top:5mm; text-align:left; }
+.dark .note,.darker .note{ color:rgba(250,248,245,.5); }
+
+.ph{ border:1pt dashed rgba(19,93,57,.34); border-radius:2.5mm; padding:4.5mm 5mm; background:rgba(19,93,57,.03); }
+.ph .tag{ font-family:"JetBrains Mono",monospace; font-size:6.6pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:2mm; }
+.ph .nm{ font-family:"Space Grotesk",sans-serif; font-size:10.5pt; font-weight:600; color:rgba(26,36,33,.34); }
+.ph .rl{ font-size:8.2pt; color:rgba(26,36,33,.34); margin-top:1mm; }
+
+.bar{ height:4pt; border-radius:99px; background:rgba(19,93,57,.1); overflow:hidden; margin-top:2.5mm; }
+.bar span{ display:block; height:100%; background:var(--green); border-radius:99px; }
+</style>
+</head>
+<body>
+
+<!-- P1 COVER -->
+<section class="page darker cover">
+  <div class="rings"></div>
+  <div class="mk">Bennie Connect</div>
+  <h1>Grow Farm Wealth<br>Together.</h1>
+  <div class="sub">The Cooperative Way.</div>
+  <div class="rule"></div>
+  <div class="desc">The digital infrastructure through which Nigeria&rsquo;s organised farming communities save, own, finance and mechanise &mdash; together.</div>
+  <div class="btm">
+    <div class="ttl">Investment &amp; Partnership Memorandum</div>
+    <div class="dt">Prepared for institutional, government and development partners &middot; 2026</div>
+  </div>
+</section>
+
+<!-- P2 CONTENTS -->
+<section class="page">
+  <div class="rh"><span>Bennie Connect</span><span>Investment &amp; Partnership Memorandum</span></div>
+  <div class="wrap">
+    <div class="sec">Contents</div>
+    <h1>What is in this<br>document.</h1>
+    <p>This memorandum sets out the case for Bennie Connect to three distinct audiences at once: venture investors, government stakeholders, and international organisations with a mandate to gather credible data and deliver measurable value in Nigeria. The argument is the same for all three. What differs is what each can do with it.</p>
+    <div class="toc">
+      <div class="ti"><span class="tn">01</span><span class="tt">The premise</span><span class="tp">03</span></div>
+      <div class="ti"><span class="tn">02</span><span class="tt">The constraint: where every intervention has died</span><span class="tp">04</span></div>
+      <div class="ti"><span class="tn">03</span><span class="tt">The asset nobody digitised</span><span class="tp">05</span></div>
+      <div class="ti"><span class="tn">04</span><span class="tt">Bennie Connect: one portal, three powers</span><span class="tp">06</span></div>
+      <div class="ti"><span class="tn">05</span><span class="tt">The compounding loop</span><span class="tp">07</span></div>
+      <div class="ti"><span class="tn">06</span><span class="tt">Distribution: inheriting communities</span><span class="tp">08</span></div>
+      <div class="ti"><span class="tn">07</span><span class="tt">Why now</span><span class="tp">09</span></div>
+      <div class="ti"><span class="tn">08</span><span class="tt">The second product: the data layer</span><span class="tp">10</span></div>
+      <div class="ti"><span class="tn">09</span><span class="tt">One platform, three mandates</span><span class="tp">11</span></div>
+      <div class="ti"><span class="tn">10</span><span class="tt">The machinery thesis</span><span class="tp">12</span></div>
+      <div class="ti"><span class="tn">11</span><span class="tt">How value accrues</span><span class="tp">13</span></div>
+      <div class="ti"><span class="tn">12</span><span class="tt">Where we are today</span><span class="tp">14</span></div>
+      <div class="ti"><span class="tn">13</span><span class="tt">The path</span><span class="tp">15</span></div>
+      <div class="ti"><span class="tn">14</span><span class="tt">The ask</span><span class="tp">16</span></div>
+      <div class="ti"><span class="tn">15</span><span class="tt">Use of funds and leadership</span><span class="tp">17</span></div>
+      <div class="ti"><span class="tn">A</span><span class="tt">Annex A: Platform inventory</span><span class="tp">18</span></div>
+      <div class="ti"><span class="tn">B</span><span class="tt">Annex B: Sources, notes and diligence checklist</span><span class="tp">19</span></div>
+    </div>
+    <div class="note">A note on discipline. Every figure in this document is either sourced and attributed, or identified as a configured platform parameter rather than realised performance. Bennie Connect is pre-launch. Nothing here is projected as achieved.</div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">02</span></div>
+</section>
+
+<!-- P3 EXEC SUMMARY / PREMISE -->
+<section class="page">
+  <div class="rh"><span>01 &middot; The Premise</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 01</div>
+    <h1>You cannot finance<br>what you cannot find.</h1>
+    <p class="lead" style="margin-bottom:5mm">Nigeria has spent five decades trying to reach its farmers. The capital was real. The policy was real. The farmers were real. The connection was not.</p>
+    <p>Nigeria&rsquo;s agricultural sector contains millions of small and medium-scale farmers who need machinery, quality inputs, financial tools and agricultural services, but who lack the individual purchasing power to reach any of them efficiently. That sentence has been written into policy documents, donor appraisals and investment memoranda for forty years. It remains true, which should tell us something about the quality of the response rather than the difficulty of the problem.</p>
+    <p>The instinct has always been to add supply. More tractors. More fertiliser. More credit lines. More programmes. Each intervention assumed that the binding constraint was the quantity of resource available at the top of the system. It was not. The binding constraint has always been at the other end: the absence of any mechanism through which a resource at the top could reliably, verifiably and repeatedly reach a specific farmer at the bottom &mdash; and be seen to have reached them.</p>
+    <div class="pull"><div class="t">The challenge is not producing more machinery. It is creating an efficient system through which farmers can access, finance and use productive agricultural assets when they need them.</div></div>
+    <p>This is not a technology observation. It is an economic one. A resource that cannot be targeted cannot be priced, cannot be financed at scale, and cannot be evaluated. It therefore attracts only the kind of capital that does not require a return &mdash; which is to say, not enough of it.</p>
+    <p><strong>Bennie Connect exists to build the missing mechanism.</strong> Not another fintech and not another agricultural marketplace, but the connective infrastructure through which organised farming communities save together, access capital, book machinery, buy inputs and grow their productive capacity &mdash; and through which verified information about all of it flows back to the institutions that need it.</p>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">03</span></div>
+</section>
+
+<!-- P4 CONSTRAINT -->
+<section class="page">
+  <div class="rh"><span>02 &middot; The Constraint</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 02</div>
+    <h1>The money was never the<br>constraint. The rails were.</h1>
+    <p>Fertiliser subsidies. Tractor schemes. Anchor borrower loans. Donor grants. Input distribution programmes. Different decades, different sponsors, different theories of change &mdash; and a strikingly consistent pattern of attrition at the same four points.</p>
+    <div class="nl">
+      <div class="nr"><div class="n">01</div><div class="t"><b>No verified identity.</b> When the recipient cannot be confirmed, nobody can prove who received what. Programmes become unauditable, which makes them both easy to divert and impossible to defend when they were not diverted.</div></div>
+      <div class="nr"><div class="n">02</div><div class="t"><b>No aggregation.</b> The cost of serving one geographically scattered smallholder exceeds the value of that relationship. So they are served once, by a programme, and never served again by a market.</div></div>
+      <div class="nr"><div class="n">03</div><div class="t"><b>No repayment history.</b> Without a record, a lender cannot price risk. Capital treats unknowable risk as unlendable risk and withdraws, leaving only subsidised money &mdash; which is finite, political, and eventually stops.</div></div>
+      <div class="nr"><div class="n">04</div><div class="t"><b>No feedback data.</b> When nothing is measured continuously, nothing is learned. The next programme is designed on the same assumptions as the last one, and reproduces the same result.</div></div>
+    </div>
+    <p>These four failures are not independent. They are the same failure seen from four angles: <strong>the farmer is not addressable.</strong> Fix addressability and all four begin to resolve at once &mdash; identity makes audit possible, aggregation makes service economic, records make credit priceable, and continuous data makes learning inevitable.</p>
+    <div class="pull"><div class="t">Every serious attempt to improve Nigerian agriculture has been an attempt to push value down a channel that does not exist.</div></div>
+    <p>The correct intervention, then, is not another programme. It is the channel.</p>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">04</span></div>
+</section>
+
+<!-- P5 COOPERATIVE -->
+<section class="page dark">
+  <div class="rh"><span>03 &middot; The Asset Nobody Digitised</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 03</div>
+    <h1>Nigeria&rsquo;s rural economy already<br>has a trust layer. It is <span class="g">a<br>century old</span>.</h1>
+    <div class="pills" style="margin-bottom:6mm">
+      <span class="pill">Cooperative</span><span class="pill">Adashe</span><span class="pill">Esusu</span><span class="pill">Ajo</span><span class="pill">Osusu</span><span class="pill">Etoto</span><span class="pill">Contribution circle</span>
+    </div>
+    <p>The most important fact about the Nigerian rural economy is one that almost every technology company building for it has managed to overlook. Millions of Nigerians already save together, already lend to one another, and already enforce repayment &mdash; with no bank, no collateral, no credit bureau and no legal recourse, at default rates that would embarrass a commercial lender.</p>
+    <p>They do it through the cooperative and its informal cousins: the rotating savings circle known variously as adashe, esusu, ajo or osusu. These institutions work because they substitute social capital for legal capital. Default is not punished by a court; it is punished by the community, which is a far more effective enforcement mechanism in a village than any contract.</p>
+    <p>This is the asset. It is enormous, it is proven over generations, and it has never been given software.</p>
+    <div class="pull"><div class="t">Trust is not the missing piece. Software is.</div></div>
+    <p>Almost every attempt to bring financial services to rural Nigeria has begun by trying to manufacture trust from scratch &mdash; building a brand, buying awareness, persuading a stranger to place money with an application they have never heard of. It is slow, expensive, and it competes directly against an incumbent institution that already has the farmer&rsquo;s confidence.</p>
+    <p><strong>The alternative is to stop competing with the cooperative and start equipping it.</strong> Give the cooperative a wallet, a savings ledger, a share register, a machinery booking system and a verified membership roll, and you have not acquired a customer. You have digitised an institution &mdash; and every member of it arrives already trusting the entity that vouches for you.</p>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">05</span></div>
+</section>
+
+<!-- P6 PLATFORM -->
+<section class="page">
+  <div class="rh"><span>04 &middot; The Platform</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 04</div>
+    <h1>One portal.<br>Three powers.</h1>
+    <p>Bennie Connect is a digital cooperative and agricultural services platform. A member joins through their cooperative or through a field agent, is verified once, and from that point holds three capabilities they did not previously have as an individual.</p>
+    <div class="grid g3" style="margin:6mm 0">
+      <div class="card">
+        <h3>Capital</h3>
+        <p>The ability to hold, grow and pool money.</p>
+        <div class="pills">
+          <span class="pill">Digital wallet</span><span class="pill">Structured savings</span><span class="pill">Cooperative shares</span><span class="pill">Dividends</span><span class="pill">Digital adashe</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Capacity</h3>
+        <p>The ability to farm at a scale one person cannot reach.</p>
+        <div class="pills">
+          <span class="pill">Equipment booking</span><span class="pill">GPS-tracked delivery</span><span class="pill">Agronomy services</span><span class="pill">Input marketplace</span><span class="pill">Produce sales</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Reach</h3>
+        <p>The ability to be found, verified and served.</p>
+        <div class="pills">
+          <span class="pill">Verified identity</span><span class="pill">Membership tiers</span><span class="pill">Field agent network</span><span class="pill">Cooperative administration</span>
+        </div>
+      </div>
+    </div>
+    <p>Each of these exists elsewhere in isolation. Wallets exist. Agricultural marketplaces exist. Equipment rental exists. What does not exist is all of them attached to a single verified identity inside a cooperative structure, so that activity in one compounds standing in the others &mdash; savings history earning booking priority, share ownership earning dividend participation, transaction record earning access to credit.</p>
+    <div class="pull"><div class="t">Integration is not a convenience here. It is the entire mechanism by which a farmer becomes financeable.</div></div>
+    <p>The platform is built and runs end to end across ten integrated modules. Annex A sets out the inventory in full.</p>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">06</span></div>
+</section>
+
+<!-- P7 LOOP -->
+<section class="page dark">
+  <div class="rh"><span>05 &middot; The Compounding Loop</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 05</div>
+    <h1>How one farmer<br>becomes an economy.</h1>
+    <svg viewBox="0 0 640 300" style="width:100%; height:52mm; margin:2mm 0 6mm" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#E7A13C" opacity="0.8"/></marker></defs>
+      <g font-family="Inter" font-size="11" fill="#FAF8F5" font-weight="600">
+        <g><circle cx="70" cy="70" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="70" y="66" text-anchor="middle">Verified</text><text x="70" y="81" text-anchor="middle">farmer</text></g>
+        <g><circle cx="232" cy="70" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="232" y="66" text-anchor="middle">Saves &amp;</text><text x="232" y="81" text-anchor="middle">owns shares</text></g>
+        <g><circle cx="394" cy="70" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="394" y="66" text-anchor="middle">Becomes</text><text x="394" y="81" text-anchor="middle">creditworthy</text></g>
+        <g><circle cx="556" cy="70" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="556" y="66" text-anchor="middle">Books</text><text x="556" y="81" text-anchor="middle">machinery</text></g>
+        <g><circle cx="556" cy="222" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="556" y="218" text-anchor="middle">Yield &amp;</text><text x="556" y="233" text-anchor="middle">income rise</text></g>
+        <g><circle cx="313" cy="222" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="313" y="218" text-anchor="middle">Coop pool</text><text x="313" y="233" text-anchor="middle">grows</text></g>
+        <g><circle cx="70" cy="222" r="46" fill="rgba(231,161,60,0.14)" stroke="#E7A13C" stroke-width="1.2"/><text x="70" y="218" text-anchor="middle">Buys more</text><text x="70" y="233" text-anchor="middle">machinery</text></g>
+      </g>
+      <g stroke="#E7A13C" stroke-width="1.3" opacity="0.68" fill="none" marker-end="url(#a2)">
+        <line x1="118" y1="70" x2="177" y2="70"/>
+        <line x1="280" y1="70" x2="339" y2="70"/>
+        <line x1="442" y1="70" x2="501" y2="70"/>
+        <line x1="556" y1="118" x2="556" y2="168"/>
+        <line x1="508" y1="222" x2="367" y2="222"/>
+        <line x1="265" y1="222" x2="124" y2="222"/>
+        <line x1="70" y1="174" x2="70" y2="124"/>
+      </g>
+    </svg>
+    <p>A field agent registers a farmer against verified national identity. The farmer opens a wallet and begins to save &mdash; often for something specific and seasonal, such as fertiliser before planting or a tractor hire before harvest. Those savings do two things at once: they accumulate a return, and they accumulate a <strong>record</strong>.</p>
+    <p>The record is what changes the farmer&rsquo;s economic status. A member with twelve months of consistent contributions and a share position in a cooperative is no longer an unknowable credit. They can be extended machinery access, input credit or a loan against a history that actually exists. Machinery raises yield; yield raises income; income raises savings and share ownership; the cooperative capital pool deepens; the pool acquires more machinery; more farmers join to reach it.</p>
+    <div class="pull"><div class="t">Every turn of this loop deepens the data, lowers the cost of capital, and raises the cost of leaving. It is not a funnel. It is a ratchet.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">07</span></div>
+</section>
+
+<!-- P8 DISTRIBUTION -->
+<section class="page">
+  <div class="rh"><span>06 &middot; Distribution</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 06</div>
+    <h1>We do not acquire customers.<br>We inherit communities.</h1>
+    <p>Nigerian consumer technology has a characteristic cause of death, and it is not product quality. It is customer acquisition cost. Companies pay to reach one person at a time, watch a large share of them churn within months, and pay again &mdash; until acquisition cost outruns lifetime value and a good product dies with an empty account.</p>
+    <p>Bennie Connect acquires at a different unit. Not the individual, but <strong>the cooperative</strong>. A single cooperative leader brings a membership that already trusts one another, already meets, already transacts together, and already has an internal enforcement mechanism. The unit economics of persuasion change completely when the persuading is done by someone the farmer has known for twenty years.</p>
+    <div class="grid g2" style="margin:6mm 0">
+      <div class="card" style="border-top-color:rgba(26,36,33,.25)">
+        <h3 style="color:rgba(26,36,33,.45)">The usual way</h3>
+        <p>Reach one stranger. Build trust from zero. Convert. Watch them leave. Repeat, at cost, forever.</p>
+      </div>
+      <div class="card">
+        <h3>Our way</h3>
+        <p>Reach one cooperative. Inherit trust already established. Convert a membership. Retention is social, not promotional.</p>
+      </div>
+    </div>
+    <p>The field agent network is the instrument that converts this into registrations. Agents operate within defined territories, register farmers against verified national identity, and are compensated on a commission structure deliberately tied to <strong>productive activity rather than sign-ups</strong> &mdash; commission accrues on membership upgrades, savings deposits, equipment bookings and marketplace purchases, at rates configured in the platform such as ten per cent on a membership upgrade and two and a half per cent on a marketplace order.</p>
+    <div class="pull"><div class="t">An agent network paid only for activity cannot profit from vanity growth. The incentive and the business model point the same way.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">08</span></div>
+</section>
+
+<!-- P9 WHY NOW -->
+<section class="page">
+  <div class="rh"><span>07 &middot; Why Now</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 07</div>
+    <h1>Ten years ago these rails<br>could not have been built.</h1>
+    <div class="sts">
+      <div class="st"><div class="v">0.27</div><div class="k">Tractors per 100&nbsp;km&sup2; in Nigeria &mdash; a mechanisation gap now officially measured and admitted.</div></div>
+      <div class="st"><div class="v">600</div><div class="k">Farmers a single tractor can serve annually under the current mechanisation model.</div></div>
+      <div class="st"><div class="v">1&nbsp;&rarr;&nbsp;600</div><div class="k">The leverage available to whoever can schedule, finance and track one machine across a verified community.</div></div>
+    </div>
+    <p style="font-size:8.4pt; color:rgba(26,36,33,.5); margin-bottom:6mm">Tractor density and per-tractor utilisation as reported by the Bank of Agriculture, June 2026.</p>
+    <p>The first two figures are the whole argument for shared access stated arithmetically. At that density, individual ownership is not a policy failure to be corrected; it is a mathematical impossibility to be designed around. One machine serving six hundred farmers is not a compromise position. It is the only configuration in which the asset is affordable and the farmer is served.</p>
+    <p>What has changed is that the infrastructure to organise that sharing now exists, and recently did not.</p>
+    <div class="nl">
+      <div class="nr"><div class="n">&mdash;</div><div class="t"><b>Identity reached the village.</b> National identity coverage has extended into rural Nigeria, which means NIN and BVN verification is now possible at the point of registration &mdash; in a field, on a phone, by an agent. Addressability became technically achievable.</div></div>
+      <div class="nr"><div class="n">&mdash;</div><div class="t"><b>Payment rails matured.</b> Naira-denominated digital transactions are ordinary. Moving value is no longer the thing you must teach before you can teach anything else.</div></div>
+      <div class="nr"><div class="n">&mdash;</div><div class="t"><b>Capital is hunting for the last mile.</b> Policy capital and donor capital are both actively searching for credible delivery mechanisms, and finding very few. The demand for this rail precedes its existence.</div></div>
+    </div>
+    <div class="pull"><div class="t">The constraint has moved. It is no longer whether the channel can be built. It is who builds it, and how quickly.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">09</span></div>
+</section>
+
+<!-- P10 DATA -->
+<section class="page dark">
+  <div class="rh"><span>08 &middot; The Second Product</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 08</div>
+    <h1>A survey tells you what a<br>farmer <span class="g">said</span>. A ledger tells you<br>what a farmer <span class="g">did</span>.</h1>
+    <p>The by-product of operating these rails is the most valuable dataset in Nigerian agriculture. It is worth being precise about why, because the distinction is not one of volume.</p>
+    <p>Almost everything currently known about the Nigerian smallholder comes from enumeration: a survey, administered periodically, at considerable expense, capturing what a farmer reported to an interviewer on one day. It is the best instrument available, and it has three structural weaknesses. It is self-reported, so it records intention and memory rather than behaviour. It is periodic, so it is stale within a year. And it is expensive, so it is never granular enough for the decisions that actually need it.</p>
+    <p>Transaction data has none of these weaknesses, because it is generated as a by-product of people spending their own money. Nobody misremembers a payment. Nobody exaggerates a savings balance that they can withdraw from.</p>
+    <div class="grid g2" style="margin:6mm 0">
+      <div class="card"><h3>Identity</h3><p>Verified, biometrically confirmed, NIN or BVN-checked and de-duplicated at the point of registration.</p></div>
+      <div class="card"><h3>Geography</h3><p>Geo-located farmland, state and local government area, mapped against real production and real service delivery.</p></div>
+      <div class="card"><h3>Behaviour</h3><p>Savings consistency, repayment, input purchase, equipment utilisation tracked by GPS from dispatch to completion.</p></div>
+      <div class="card"><h3>Currency</h3><p>Refreshed continuously by use, rather than captured once and decaying from the moment of collection.</p></div>
+    </div>
+    <div class="pull"><div class="t">This is the asset that makes Bennie Connect a national institution rather than an application.</div></div>
+    <div class="note">Data governance. A dataset of this sensitivity carries obligations as well as value. Bennie Connect&rsquo;s position is that farmer data is held under consent, that identity data is processed under Nigerian data protection requirements, and that partner access is provided in aggregated and anonymised form except where a farmer has consented to a specific programme. The commercial value of the asset depends entirely on the trust that produces it.</div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">10</span></div>
+</section>
+
+<!-- P11 THREE MANDATES -->
+<section class="page">
+  <div class="rh"><span>09 &middot; Three Mandates</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 09</div>
+    <h1>One platform.<br>Three mandates.</h1>
+    <p>The same infrastructure answers three different institutional questions. This is the reason a blended capital structure is appropriate rather than opportunistic.</p>
+    <h2 style="margin-top:6mm; font-size:13pt">For Nigerian venture capital</h2>
+    <p>A distribution moat that compounds instead of decaying, because acquisition happens through an institution rather than an advertisement. Five distinct revenue lines from a single user, recurring by agricultural season rather than by marketing campaign. A data asset with no substitute and no second source. And a category with no incumbent &mdash; the Nigerian cooperative economy has never been anybody&rsquo;s software market, despite being one of the largest organised economic structures in the country.</p>
+    <h2 style="margin-top:5mm; font-size:13pt">For government stakeholders</h2>
+    <p>A verified rail for programme delivery. Fertiliser subsidy, mechanisation schemes, anchor borrower credit and input distribution can each be routed to identified, geo-located, biometrically confirmed farmers with a complete audit trail from disbursement to receipt. The question &ldquo;did it reach the farmer?&rdquo; becomes answerable, per farmer, in real time. <strong>Leakage becomes measurable delivery.</strong> The state does not need to build this infrastructure; it needs to plug into it.</p>
+    <h2 style="margin-top:5mm; font-size:13pt">For international organisations</h2>
+    <p>A living monitoring and evaluation instrument. Disaggregated, gender-tagged, geo-referenced beneficiary data, continuously updated, produced by operations rather than by enumeration &mdash; alongside the mechanism to disburse to real identified people and verify that the disbursement landed. For an organisation whose mandate requires both credible data extraction and demonstrable value delivered in Nigeria, the two requirements are satisfied by the same system, at the same time, at a fraction of the cost of satisfying either separately.</p>
+    <div class="pull"><div class="t">Each institution wants something different. All three want it delivered through the same missing channel.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">11</span></div>
+</section>
+
+<!-- P12 MACHINERY -->
+<section class="page">
+  <div class="rh"><span>10 &middot; The Machinery Thesis</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 10</div>
+    <h1>Turn an asset a farmer cannot buy<br>into a service a farmer can book.</h1>
+    <p>Mechanisation is where the cooperative model stops being a financial arrangement and starts being a productivity intervention. The arithmetic of ownership is hopeless: a tractor costs more than a smallholder will accumulate across a working life of farming, which is precisely why tractor density sits where the Bank of Agriculture reports it.</p>
+    <p>The arithmetic of <em>access</em> is entirely different. Scheduled by software, financed from a cooperative capital pool, tracked by GPS from dispatch to completion, rated by the farmer afterwards and settled inside a wallet, a machine stops being capital the farmer must raise and becomes capacity the farmer can rent for a season.</p>
+    <table>
+      <tr><th>The arithmetic of access</th><th>Detail</th><th style="text-align:right">Figure</th></tr>
+      <tr><td class="lbl">Cost to own a tractor</td><td>Beyond the lifetime accumulation of a smallholder farmer</td><td class="num">Impossible</td></tr>
+      <tr><td class="lbl">Cost to book a service</td><td>Per engagement, at the platform&rsquo;s configured service pricing</td><td class="num">&#8358;25k&ndash;85k</td></tr>
+      <tr><td class="lbl">Farmers served per tractor</td><td>Annually, under the current mechanisation model</td><td class="num">~600</td></tr>
+      <tr><td class="lbl">Equipment classes supported</td><td>Tractors, harvesters, planters, threshers, irrigation, drone sprayers, fertigation drones, transport</td><td class="num">8</td></tr>
+    </table>
+    <p>This is also the mechanism that makes an asset-backed machinery facility investable rather than charitable. A tractor placed onto the platform is not a donated asset hoping for utilisation; it is a revenue-generating unit with a scheduled book, a verified customer base, GPS-confirmed delivery and a settlement record. <strong>Utilisation stops being a hope and becomes a measurement.</strong></p>
+    <div class="pull"><div class="t">The machine does not need to be owned to be used. It needs to be found, booked, paid for and accounted for.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">12</span></div>
+</section>
+
+<!-- P13 BUSINESS MODEL -->
+<section class="page">
+  <div class="rh"><span>11 &middot; How Value Accrues</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 11</div>
+    <h1>One farmer. Five revenue lines.<br>Recurring by season.</h1>
+    <p>The integration argument made in Section 04 has a direct commercial consequence. Because a single verified member transacts across capital, capacity and marketplace functions, the platform monetises the same relationship five separate ways &mdash; and does so on an agricultural rhythm, which recurs reliably, rather than a promotional one, which does not.</p>
+    <table>
+      <tr><th>Revenue line</th><th>Mechanism</th><th style="text-align:right">Configured rate</th></tr>
+      <tr><td class="lbl">Membership subscriptions</td><td>Annual tiered membership unlocking savings products, share capacity, booking priority, service discounts and dividend participation</td><td class="num">&#8358;15k / 35k / 75k</td></tr>
+      <tr><td class="lbl">Savings and float</td><td>Structured savings products: flexible, goal-based target, fixed-term lock and harvest-aligned seasonal plans</td><td class="num">10&ndash;14.5% APY</td></tr>
+      <tr><td class="lbl">Equipment bookings</td><td>Commission on every machinery engagement dispatched, tracked and completed through the platform</td><td class="num">Per booking</td></tr>
+      <tr><td class="lbl">Marketplace</td><td>Take rate on agricultural inputs, equipment and produce transacted between merchants and members</td><td class="num">2.5%</td></tr>
+      <tr><td class="lbl">Cooperative shares</td><td>Share issuance, secondary trading and dividend administration within the cooperative capital pool</td><td class="num">&#8358;500 / share</td></tr>
+    </table>
+    <p>Three features of this structure are worth drawing out. First, the membership tier is not a paywall but a <strong>commitment device</strong>: a farmer who has paid an annual subscription has already self-selected into engagement, and the tier structure rewards depth rather than merely permitting access. Second, savings and share products build the cooperative capital pool that finances the machinery, so the financial and physical sides of the business fund one another. Third, the marketplace and booking take rates scale with farmer prosperity &mdash; the platform earns more precisely when the farmer earns more, which is the only alignment that survives a bad season.</p>
+    <div class="note">Rates shown are the platform&rsquo;s configured product parameters as built, not realised revenue or projections. Bennie Connect is pre-launch; see Section 12.</div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">13</span></div>
+</section>
+
+<!-- P14 STATUS -->
+<section class="page dark">
+  <div class="rh"><span>12 &middot; Where We Are Today</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 12</div>
+    <h1>Built. Not yet launched.<br>We say so plainly.</h1>
+    <p>A document of this kind is usually the place where a company becomes imprecise about its stage. We would rather be exact, for two reasons: diligence will establish the position regardless, and a thesis of this strength does not require exaggeration to carry it.</p>
+    <div class="grid g3" style="margin:6mm 0">
+      <div class="card">
+        <h3>What exists</h3>
+        <p>A complete ten-module platform running end to end: wallet, savings, cooperative shares, adashe circles, membership, equipment booking, agricultural services, input marketplace, and the field agent and commission terminal.</p>
+      </div>
+      <div class="card">
+        <h3>How it is built</h3>
+        <p>A React application over a NestJS and MongoDB back end, designed for NIN and BVN verification, multi-gateway naira payments, GPS-tracked service delivery, tiered membership and role-based cooperative administration.</p>
+      </div>
+      <div class="card">
+        <h3>What is not true yet</h3>
+        <p><strong>No live users. No revenue. No deployed machinery. No signed cooperative agreements presented in this document.</strong> The software is finished; the deployment is not.</p>
+      </div>
+    </div>
+    <p>What is being raised, therefore, is not capital to discover whether the product can be built. That question is answered. It is capital to put finished software in front of organised farmers, to place the first machinery into the shared pool, and to establish the cooperative onboarding playbook that everything afterwards replicates.</p>
+    <div class="pull"><div class="t">The execution risk here is distribution and operations, not engineering. We would rather an investor price that risk accurately than discover it later.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">14</span></div>
+</section>
+
+<!-- P15 ROADMAP -->
+<section class="page">
+  <div class="rh"><span>13 &middot; The Path</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 13</div>
+    <h1>From one cooperative<br>to national infrastructure.</h1>
+    <p>The sequence below is deliberately conservative about breadth and deliberately aggressive about depth. Platforms of this kind fail by spreading thin across many states before the unit works anywhere.</p>
+    <div class="grid g2" style="margin:6mm 0">
+      <div class="card">
+        <h3>Phase 1 &middot; Prove &nbsp;&middot;&nbsp; Months 0&ndash;6</h3>
+        <p>One state. A founding set of cooperatives. Agent network live and registering against verified identity. First machinery placed onto the platform. The deliverable is not a user number &mdash; it is a <strong>repeatable cooperative onboarding playbook</strong>.</p>
+        <div class="bar"><span style="width:22%"></span></div>
+      </div>
+      <div class="card">
+        <h3>Phase 2 &middot; Densify &nbsp;&middot;&nbsp; Months 6&ndash;18</h3>
+        <p>Depth before breadth. Saturate the first state, grow the shared equipment pool to meaningful utilisation, and prove the bridge from savings history to affordable credit &mdash; the step that converts a platform into a financial institution.</p>
+        <div class="bar"><span style="width:45%"></span></div>
+      </div>
+      <div class="card">
+        <h3>Phase 3 &middot; Replicate &nbsp;&middot;&nbsp; Months 18&ndash;36</h3>
+        <p>Multi-state expansion using the proven playbook, with government and donor programmes integrated directly onto the rail rather than running alongside it.</p>
+        <div class="bar"><span style="width:72%"></span></div>
+      </div>
+      <div class="card">
+        <h3>Phase 4 &middot; Become &nbsp;&middot;&nbsp; Month 36+</h3>
+        <p>The default rail for agricultural programme delivery in Nigeria &mdash; the layer that other institutions build on rather than around, and the reference dataset for the sector.</p>
+        <div class="bar"><span style="width:100%"></span></div>
+      </div>
+    </div>
+    <div class="pull"><div class="t">The test of Phase 1 is not how many farmers joined. It is whether the second cooperative was cheaper to onboard than the first.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">15</span></div>
+</section>
+
+<!-- P16 THE ASK -->
+<section class="page dark">
+  <div class="rh"><span>14 &middot; The Ask</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 14</div>
+    <h1>Three instruments.<br>Three mandates.<br>One platform.</h1>
+    <p>Bennie Connect is raising a blended structure rather than a single round, because the thing being built serves three institutions whose capital works in three different ways. Each instrument is useful on its own. Together they build the whole.</p>
+    <div class="grid g3" style="margin:6mm 0">
+      <div class="card">
+        <h3>Equity</h3>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:6.8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#E7A13C; margin-bottom:2mm">Venture investors</p>
+        <p>Builds the company: team, field operation and growth engine. Returns accrue from the compounding distribution advantage and the five revenue lines it carries.</p>
+      </div>
+      <div class="card">
+        <h3>Grant &amp; programme funding</h3>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:6.8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#E7A13C; margin-bottom:2mm">International organisations</p>
+        <p>Funds the data and inclusion layer: verified registration at scale, gender-disaggregated monitoring, and open reporting against mandate &mdash; produced by operations rather than by survey.</p>
+      </div>
+      <div class="card">
+        <h3>Machinery facility</h3>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:6.8pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#E7A13C; margin-bottom:2mm">Government &amp; development finance</p>
+        <p>Asset-backed capital purchasing equipment placed onto the platform, generating utilisation revenue against a serviceable base of approximately 600 farmers per machine per year.</p>
+      </div>
+    </div>
+    <p>The structure has a deliberate property: no single instrument is asked to carry a purpose it is badly suited to. Venture capital is not asked to fund tractors it cannot depreciate. Grant capital is not asked to underwrite commercial risk. Development finance is not asked to fund software overhead. Each is pointed at the part of the problem it was designed for.</p>
+    <div class="pull"><div class="t">Each instrument is useful alone. Together they build the thing.</div></div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">16</span></div>
+</section>
+
+<!-- P17 USE OF FUNDS + TEAM -->
+<section class="page">
+  <div class="rh"><span>15 &middot; Use of Funds &amp; Leadership</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Section 15</div>
+    <h1>What the capital buys.</h1>
+    <table>
+      <tr><th>Allocation</th><th>Purpose</th><th style="text-align:right">Share</th></tr>
+      <tr><td class="lbl">Farmer &amp; cooperative acquisition</td><td>Field agent network, cooperative partnerships, registration and identity verification operations</td><td class="num">30%</td></tr>
+      <tr><td class="lbl">Machinery &amp; equipment</td><td>Tractors, threshers, planters and drone services deployed into the shared pool</td><td class="num">25%</td></tr>
+      <tr><td class="lbl">Platform &amp; compliance</td><td>Hardening, security, regulatory compliance, payment and identity integrations</td><td class="num">20%</td></tr>
+      <tr><td class="lbl">Data, M&amp;E and reporting</td><td>The measurement layer serving government and international partners</td><td class="num">10%</td></tr>
+      <tr><td class="lbl">Team</td><td>Engineering, field leadership, cooperative relations and finance</td><td class="num">10%</td></tr>
+      <tr><td class="lbl">Working capital</td><td>Runway buffer and contingency</td><td class="num">5%</td></tr>
+    </table>
+    <p style="font-size:8.4pt; color:rgba(26,36,33,.5)">Allocation is expressed as a share of the blended raise so that each instrument can be sized, committed and drawn independently.</p>
+    <hr>
+    <h2 style="margin-top:2mm">Leadership</h2>
+    <div class="grid g3" style="margin:4mm 0">
+      <div class="ph"><div class="tag">To complete</div><div class="nm">Founder &amp; CEO</div><div class="rl">Name, credential, prior record</div></div>
+      <div class="ph"><div class="tag">To complete</div><div class="nm">Technology</div><div class="rl">Name, credential, prior record</div></div>
+      <div class="ph"><div class="tag">To complete</div><div class="nm">Field &amp; Cooperative Operations</div><div class="rl">Name, credential, prior record</div></div>
+    </div>
+    <div class="grid g3">
+      <div class="ph"><div class="tag">To complete</div><div class="nm">Finance &amp; Compliance</div><div class="rl">Name, credential, prior record</div></div>
+      <div class="ph"><div class="tag">To complete</div><div class="nm">Advisory Board</div><div class="rl">Agricultural, cooperative and policy advisors</div></div>
+      <div class="ph"><div class="tag">To complete</div><div class="nm">Institutional Partners</div><div class="rl">Cooperatives, suppliers, state bodies</div></div>
+    </div>
+    <div class="note">These panels are intentionally blank. Nothing in this document is invented, including the people in it.</div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">17</span></div>
+</section>
+
+<!-- P18 ANNEX -->
+<section class="page">
+  <div class="rh"><span>Annex</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Annex A</div>
+    <h2>Platform inventory</h2>
+    <table>
+      <tr><th>Module</th><th>Function as built</th></tr>
+      <tr><td class="lbl">Digital wallet</td><td>Naira deposits, withdrawals, transfers and internal settlement, with multi-gateway payment support and a full transaction ledger</td></tr>
+      <tr><td class="lbl">Savings products</td><td>Flexible savings, goal-based target savings, fixed-term locked deposits and harvest-aligned seasonal plans, at configured rates from 10% to 14.5% APY</td></tr>
+      <tr><td class="lbl">Cooperative shares</td><td>Share purchase and sale, portfolio and book value tracking, price history and dividend participation</td></tr>
+      <tr><td class="lbl">Adashe / esusu circles</td><td>Digital rotating savings groups with slots, payout scheduling, member voting, attendance, group messaging and repayment-consistency tracking</td></tr>
+      <tr><td class="lbl">Membership management</td><td>Four-tier membership with configured annual fees, benefit entitlements, renewal history and eligibility control across products</td></tr>
+      <tr><td class="lbl">Equipment booking</td><td>Booking across eight equipment classes, with operator assignment, deposits, GPS tracking, completion evidence and farmer rating</td></tr>
+      <tr><td class="lbl">Agricultural services</td><td>Thirteen service categories including soil testing, farm mapping, precision agriculture, drone services, insurance and training, with reviews and ratings</td></tr>
+      <tr><td class="lbl">Input marketplace</td><td>Eight product categories across seeds, fertilisers, agrochemicals, equipment, livestock inputs, irrigation, greenhouse materials and produce, with cart, orders and fulfilment states</td></tr>
+      <tr><td class="lbl">Agent terminal</td><td>Field registration with NIN, BVN, voter card or national ID capture, biometric verification workflow, KYC states, territory and commission tracking</td></tr>
+      <tr style="border:none"><td class="lbl">Administration</td><td>Role-based access across super administrator, administrator, cooperative manager, member and agent, with cooperative-level structures, dues and document verification</td></tr>
+    </table>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">18</span></div>
+</section>
+
+<!-- P19 ANNEX B -->
+<section class="page">
+  <div class="rh"><span>Annex</span><span>Bennie Connect</span></div>
+  <div class="wrap">
+    <div class="sec">Annex B</div>
+    <h2>Sources and notes</h2>
+    <div class="nl" style="margin-top:3mm">
+      <div class="nr"><div class="n">1</div><div class="t"><b>Tractor density of 0.27 per 100 square kilometres</b> and <b>one tractor serving approximately 600 farmers annually</b> are as reported by the Bank of Agriculture, June 2026, and carried forward from the Bennie Connect founding brief.</div></div>
+      <div class="nr"><div class="n">2</div><div class="t"><b>All naira rates, tiers, service prices and commission percentages</b> in this document are the platform&rsquo;s configured product parameters as built. They are not realised revenue, forecasts or commitments, and may be revised before launch.</div></div>
+      <div class="nr"><div class="n">3</div><div class="t"><b>Bennie Connect is pre-launch.</b> No user, revenue, machinery or partnership figures are claimed anywhere in this document, and none should be inferred from it.</div></div>
+      <div class="nr"><div class="n">4</div><div class="t"><b>Leadership, partner and pipeline panels are intentionally unfilled</b> pending completion by the company.</div></div>
+    </div>
+
+    <hr>
+
+    <h2 style="margin-top:2mm">What a partner should test</h2>
+    <p>We would rather name the questions than wait to be asked them. The following are the points on which this thesis should be interrogated, in the order they matter.</p>
+    <table>
+      <tr><th>Question</th><th>Where the answer will come from</th></tr>
+      <tr><td class="lbl">Will cooperatives adopt?</td><td>Phase 1. The single most important variable, and the one no amount of engineering de-risks. Test it by the cost and time to onboard the second cooperative versus the first.</td></tr>
+      <tr><td class="lbl">Will agents perform?</td><td>Commission is tied to productive activity rather than sign-ups, so agent earnings are themselves the measure. Test by earnings per active agent, not registrations.</td></tr>
+      <tr><td class="lbl">Does machinery utilisation hold?</td><td>GPS-tracked dispatch and completion make utilisation observable per asset rather than estimated. Test against the serviceable base per machine.</td></tr>
+      <tr><td class="lbl">Does savings convert to credit?</td><td>Phase 2. The step that turns a platform into a financial institution, and the point at which the data asset starts to price risk.</td></tr>
+      <tr style="border:none"><td class="lbl">Is the data defensible?</td><td>Consent, identity verification and data protection compliance are prerequisites, not features. Test the governance before valuing the asset.</td></tr>
+    </table>
+    <div class="note">This memorandum is an invitation to diligence, not a substitute for it. Figures, product parameters and operating assumptions are available for inspection on request.</div>
+  </div>
+  <div class="rf"><span>Bennie Connect</span><span class="pn">19</span></div>
+</section>
+
+<!-- P19 BACK -->
+<section class="page darker cover">
+  <div class="rings"></div>
+  <div class="sec" style="color:var(--gold)">The Investment Vision</div>
+  <h1 style="font-size:27pt; line-height:1.18">Build the platform.<br>Aggregate the farmers.<br>Mobilise the capital.<br>Deploy the machinery.<br><span class="g">Grow the food economy.</span></h1>
+  <div class="rule"></div>
+  <div class="desc" style="font-size:12pt; line-height:1.5">Nigeria will not be fed by bigger farms.<br>It will be fed by <strong>better-organised ones</strong>.</div>
+  <div class="btm">
+    <div class="ttl">Bennie Connect</div>
+    <div class="dt">Grow Farm Wealth Together &middot; The Cooperative Way</div>
+  </div>
+</section>
+
+</body>
+</html>
