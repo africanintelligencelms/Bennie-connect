@@ -1,9 +1,9 @@
 # Better seed and working machines, paid back at harvest
-### A $150,000 senior secured note at 12%, prepared for Ionnie McNeill, ACDB Capital
+### A $150,000 senior secured note at 12%, prepared for Ionnie McNeill, ACDBE Capital
 
 *Presented by Jerry Isaac Mallo, Founder & CEO, Bennie Agro, Jos, Plateau State. December 2026.*
 
-> **In one line:** One app links 122 organised potato-farming groups to certified seed and tested machines. Your $150,000 note, in one wire at 12% paid monthly, scales it. Repayment comes from harvests, and members' growing savings take over the seed fund so your principal comes home.
+> **In one line:** One app links 122 organised potato-farming groups and about 2,000 farmers to certified seed and tested machines. Your $150,000 note, in one wire at 12% paid monthly, scales it. Repayment comes from harvests, and members' growing savings take over the seed fund so your principal comes home.
 
 *Diaspora capital · African-built machines · African farmers.* This document follows the pitch deck slide for slide.
 
@@ -61,14 +61,16 @@ On the public record:
 
 **What's new:** seed and machine credit at this scale. So we start with the groups with the longest fee record. The engines on Bennie machines are assembled locally from imported ZS1115 kits; Bennie does not claim to manufacture the engines.
 
-## 5. A member's season: save, plant better, harvest more, save more
+## 5. How you get paid, from the member's phone
 
-1. **Save:** each member saves 10% of the season's seed loan in the app before planting.
-2. **Vouch:** five members of an existing group guarantee each other.
-3. **Plant:** certified seed on credit, and a pump or walking tractor from the hub, leased or hired by the hour.
-4. **Harvest:** repay through the wallet. Part of the gain stays saved, toward next season and a machine of their own.
+Four screens from the working prototype (sample data), in the order your money is protected:
 
-Plateau farmers grow potatoes in the rains and again under irrigation in the dry season, so the money turns twice a year.
+1. **Join:** an ID card for every member, and the fee they already pay.
+2. **Save:** 10% of the season's seed loan saved in the app before planting.
+3. **Vouch:** savings circles members already trust become a guarantee from five members of an existing group.
+4. **Repay:** repayments and savings through the wallet, at harvest. Part of the gain stays saved, toward next season and a machine of their own.
+
+Between saving and repaying, members get certified seed on credit and a pump or walking tractor from the hub, leased or hired by the hour. Seed and machine credit is the next app module to build. Plateau farmers grow potatoes in the rains and again under irrigation in the dry season, so the money turns twice a year.
 
 ## 6. Where your $150,000 goes
 
@@ -93,14 +95,14 @@ Machines are Bennie-built units on ZS1115 engines: about ₦411,000 landed per e
 
 **One honest difference:** your note holds the machines as security rather than owning them outright, and the seed is a one-season loan, not rent. If you would rather own the machines outright and lease them to the cooperative, we can write it that way.
 
-## 8. Impact you can count
+## 8. Impact you can count: loans, jobs, livelihoods
 
-Reported every quarter from the app's own records, and open to a visit in any of the six areas:
+Counted the way Panda Africa counts. Reported every quarter from the app's own records, and open to a visit in any of the six areas:
 
-- **Farmers:** members financed, by group and area, with how many are women.
-- **Yield:** bags harvested per member, recorded at collection, against last season.
-- **Income:** what each member earned after repaying, machine hire included.
-- **Savings:** what members keep in the app, and how much of the seed fund it covers.
+- **Loans disbursed:** seed and machine loans, by number and naira value, by group and area.
+- **Jobs:** field agents, hub operators and assemblers, created and sustained.
+- **Livelihoods:** members and their households, starting from about 2,000 farmers in 122 groups.
+- **Harvest and savings:** bags harvested per member, and what members keep saved in the app.
 
 ## 9. Currency, said plainly: farmers repay in naira; we carry that risk, not you
 
@@ -141,7 +143,7 @@ Interest is $1,500 every month from month 1. Principal returns as $75,000 at mon
 | Security | Title to every machine, members' savings, group guarantees, Bennie Agro's guarantee |
 | Your effort | Sign once. One wire. A statement every month. |
 
-12% is three points above the 9% your own ACDB note pays. Over 24 months you receive $36,000 in interest.
+12% is three points above the 9% your own ACDBE note pays. Over 24 months you receive $36,000 in interest.
 
 ## 12. How your principal is defended
 
@@ -168,7 +170,7 @@ If any of these is a dealbreaker for you, we would rather hear it now.
 
 ## 14. By their fruits: judge us by the harvest
 
-Diaspora money, machines built in Jos, harvests on the Plateau. Visit the groups before you decide. There is no closing date. Once you wire, you'll see every repayment, every bag harvested and every naira saved, every month. Tell us what would make this a yes, and what would make it a no.
+Diaspora money, machines built in Jos, harvests on the Plateau. Visit the groups before you decide. This is how your Panda Africa partnership began: a first investment, watched closely. There is no closing date. Once you wire, you'll see every repayment, every bag harvested and every naira saved, every month. Tell us what would make this a yes, and what would make it a no.
 
 **Jerry Isaac Mallo**, Founder & CEO, Bennie Agro, Jos, Plateau State
 
