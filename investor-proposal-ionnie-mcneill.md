@@ -261,6 +261,6 @@ Diaspora money → machines built in Jos → harvests on the Plateau → and bac
 11. **Legal.** The legal form of Bennie Agro Group's guarantee (no pledge over engines is offered); the Certificate of Capital Importation with the receiving bank.
 12. **The co-op list.** Check possible duplicates ("Balka Multi-purpose" twice in Mangu; "Futhai Chwai Foh" and "Futra Chwai Foh" in Bokkos). "Kwarpo Sarah Silas" in Jos South reads like a person's name and is left off the on-screen list.
 13. **Flyer.** Replace the old phone number with the new one before printing.
-14. **Amount.** The latest brief mentioned "$150,000"; the deck and this document keep $200,000 at 10% (the last explicit instruction). Change both together if the ask is $150,000 ($165,000 at month 12).
+14. **Amount.** Confirmed: the ask stays at $200,000 at 10%, repaid as $220,000 at month 12. (An earlier brief mentioned $150,000; that is superseded.)
 15. **Q2 evidence.** Count of machines sold and delivered, and named customers, to put on the "Built, delivered, ordered" slide.
 16. **Group lines.** Confirm Agricultural services (machine hire) and Seed distribution and financing are operating today, with any revenue figures; the deck presents them as existing lines.
