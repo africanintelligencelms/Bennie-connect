@@ -1,42 +1,99 @@
-# Better seed and working machines, paid back at harvest
-### A $150,000 senior secured note at 12%, prepared for Ionnie McNeill, ACDBE Capital
+# Tractors built in Jos, within reach of every Plateau farmer
+### Prepared for Ionnie McNeill, ACDBE Capital
 
 *Presented by Jerry Isaac Mallo, Founder & CEO, Bennie Agro, Jos, Plateau State. December 2026.*
 
-> **In one line:** One app links 122 organised potato-farming groups and about 2,000 farmers to certified seed and tested machines. Your $150,000 note, in one wire at 12% paid monthly, scales it. Repayment comes from harvests, and members' growing savings take over the seed fund so your principal comes home.
+> **In one line:** Bennie Agro builds the engines and the machines. Bennie Connect puts them in the hands of 122 farmer groups. Your note funds the first, most proven rung: engines that already sell.
 
 *Diaspora capital · African-built machines · African farmers.* This document follows the pitch deck slide for slide.
 
 ---
 
-## 1. The gap you already fight
+## 1. Nigeria by the numbers
 
-> "Bank of America is borrowing our money in the form of a CD and not lending it to us." (You, on the Commercial Builders Network)
+A young country that farms, and already moves money by phone.
 
-Plateau's potato farmers have land and skill. They lack three things:
+| | |
+|---|---|
+| **237 million** people | Africa's most populous country (2025 estimate) |
+| **60%+ under 30** | A workforce that will farm with machines, or leave farming |
+| **~50 million farmers** | 70–80% of them smallholders on a few hectares |
+| **57% of adults** use mobile money or agents | Up from 32% in 2020 |
+| **11.2 billion** instant bank transfers in 2024 | Cash moves fast, villages included: the rails for a farmer app already exist |
 
-- **Seed.** Certified seed costs more upfront than most can pay, so many replant last year's, and yields fall.
-- **Power.** A pump or tractor costs ₦450,000 or more, or credit at about 2% a month.
-- **Credit.** Banks can't identify, judge or collect from smallholders, so they don't lend.
+*Sources: National Population Commission; FAO; EFInA Access to Finance survey 2023; NIBSS 2024.*
 
-You closed this gap for Black contractors at home, and in Zambia through Panda Africa. This note closes it for Plateau's farmers.
+## 2. Where we work: the Plateau
 
-## 2. The moat: the trust loop
+The Plateau grows about half of Nigeria's Irish potatoes.
 
-Four things only we hold together:
+- **Cool and high:** about 1,200 metres up, one of the few places in West Africa where potatoes thrive.
+- **Two seasons a year:** rain-fed, then dry-season under irrigation.
+- **Main areas:** Bokkos, Mangu, Barkin Ladi, Jos South and Pankshin: where our farmer groups are.
+
+## 3. Three value chains, one set of machines
+
+| Crop | Today |
+|---|---|
+| **Potato** | 122 farmer groups already organised and paying to belong. The first to go digital. |
+| **Maize** | Grown beside potato across the Plateau. Bennie shellers replace shelling by hand. |
+| **Rice** | Grown in the southern lowlands. Bennie threshers replace threshing by hand. |
+
+## 4. The problem: time is the one input a farmer can't buy
+
+- **Planting windows are short.** The rains don't wait for a field still being dug by hand.
+- **Tractors are scarce.** At peak season hire comes late, or not at all.
+- **Owning one is out of reach.** Machines cost ₦450,000 and up; credit costs about 2% a month.
+
+The answer isn't more land. It's a tractor on the right day, at a price a farmer can pay. That is a booking problem, and a phone solves it.
+
+## 5. Bennie Connect: hire a tractor from your phone
+
+1. **Choose the job and the day:** ploughing, ridging, harrowing or hauling, for the field size you have.
+2. **A tractor and operator arrive:** a Bennie machine with a trained operator, booked through your group.
+3. **Pay from your wallet:** a text confirms it. Every receipt builds the record that later earns credit.
+
+*The deck shows app design screens with sample data.*
+
+## 6. Everything a member group needs, in one app
+
+Equipment hire (first) · Agro services · Inputs market · Wallet · Savings · Adashe (rotating savings) · Shares · Membership card · Agent terminal.
+
+**What farmers get:** time back at planting, lower costs, and a record that earns credit.
+
+## 7. Onboarding built for rural signal
+
+1. **An agent comes to the group:** members register at the meetings they already attend.
+2. **Saved offline, sent later:** the agent's phone keeps records and uploads when signal returns.
+3. **Any phone works:** text-message confirmations and USSD payments; no smartphone needed.
+
+**Phase 1 of digitalisation starts February 2027** with the 122 potato groups. It is funded separately, not by this note.
+
+## 8. The moat: the trust loop
 
 | | Piece | What it does |
 |---|---|---|
-| 01 | **Identity** | Every member registered by biometrics, through our field agents |
+| 01 | **Identity** | Every member registered by our agents, inside a group that knows them |
 | 02 | **Savings** | Harvest savings in the app: a credit record and a down payment |
-| 03 | **Harvest collection** | Repayments through the wallet, timed to when the crop sells |
-| 04 | **The inputs** | Certified seed, and tested machines Bennie builds, services and can take back |
+| 03 | **Collection** | Payments through the wallet, timed to when the crop sells |
+| 04 | **The machines** | Built, serviced and, if need be, taken back by Bennie |
 
-*Seed and machines give farmers a reason to use the app. The app gives them a way to pay, and to save.* It is the model pay-as-you-go solar companies such as Sun King and M-KOPA proved: the product brings the customer; financing and service build the business.
+*Machines give farmers a reason to use the app. The app gives them a way to pay, save and build a record.*
 
-## 3. The record you require: 122 groups that already pay to belong
+## 9. Hire purchase: own the machine, pay at harvest
 
-The groups sit under the state body for Solanum (Irish potato) farmers on the Plateau. **Every group pays a membership fee today**, before any seed or machine is offered. Groups that pay to belong have already shown the two things a lender needs: they trust the group, and they pay.
+> "Bank of America is borrowing our money in the form of a CD and not lending it to us." (You, on the Commercial Builders Network)
+
+The same gap, on the Plateau: farmers' money sits in banks that won't lend it back to them.
+
+- **Deposit from savings** a group or farmer has built up in the app.
+- **Bennie delivers the machine** and keeps title until it is paid off.
+- **Instalments follow the harvest**, collected through the wallet.
+- **If payments stop**, the machine comes back, is serviced and goes to the next group.
+
+## 10. The existing ecosystem: 122 groups that already pay to belong
+
+Coordinated by the state body for Solanum (Irish potato) farmers. Every group pays a membership fee today.
 
 | Local government area | Groups |
 |---|---:|
@@ -48,129 +105,99 @@ The groups sit under the state body for Solanum (Irish potato) farmers on the Pl
 | Riyom | 1 |
 | **Total** | **122** |
 
-The full list, with contact persons, is shared only with the groups' consent.
+The deck shows a Plateau map shaded by group count, with the group names cycling by area. Group names only; contact persons and phone numbers are shared only with the groups' consent.
 
-## 4. A proven operator, not a startup
-
-On the public record:
+## 11. A proven innovator, not a startup
 
 - Founder & CEO, Bennie Agro, Jos
-- Builds farm machinery (threshers, mills and more) to replace costlier imports
-- SME of the Year, inaugural Nigerian MSME Awards, 2018
-- Built Nigeria's first carbon-fibre sports car, Abuja, 2019
+- SME of the Year, Nigerian MSME Awards, 2018
+- Farm machinery built in Jos to replace costlier imports
+- Nigeria's first carbon-fibre sports car, built by Bennie, 2019
+- Featured on Channels TV: "How Mallo is training the next generation of engineers"
+- Speaker at the TETFund National Research Fair
 
-**What's new:** seed and machine credit at this scale. So we start with the groups with the longest fee record. The engines on Bennie machines are assembled locally from imported ZS1115 kits; Bennie does not claim to manufacture the engines.
+## 12. The product your note funds: the Bennie diesel engine
 
-## 5. How you get paid, from the member's phone
+The heart of every machine. One engine, many buyers: tractors, maize shellers, threshers, generators, water pumps, and distributors well beyond farming. The note is backed by a versatile product with demand, not a single bet on tractors.
 
-Four screens from the working prototype (sample data), in the order your money is protected:
+## 13. Tested, ordered, ready to scale
 
-1. **Join:** an ID card for every member, and the fee they already pay.
-2. **Save:** 10% of the season's seed loan saved in the app before planting.
-3. **Vouch:** savings circles members already trust become a guarantee from five members of an existing group.
-4. **Repay:** repayments and savings through the wallet, at harvest. Part of the gain stays saved, toward next season and a machine of their own.
+- **Proven:** one container of 117 engines imported, assembled and tested in Jos.
+- **Demand:** 500 engines ordered by Munich Agro Supplies, at ₦500,000 each.
+- **Constraint:** assembly in Nigeria costs more. Assembling engines here, and casting our own parts in our foundry (backward integration), brings it down.
 
-Between saving and repaying, members get certified seed on credit and a pump or walking tractor from the hub, leased or hired by the hour. Seed and machine credit is the next app module to build. Plateau farmers grow potatoes in the rains and again under irrigation in the dry season, so the money turns twice a year.
+*With limited funding, we cannot scale.*
 
-## 6. Where your $150,000 goes
+## 14. Impact: available, affordable tractors and farm services
 
-| Use | Amount | Share | What it does |
-|---|---:|---:|---|
-| Seed fund | $75,000 | 50% | Certified seed on credit, repaid at harvest; turns every season |
-| Machines | $45,000 | 30% | Pumps and walking tractors at hubs, leased or hired by the hour |
-| The link | $21,000 | 14% | Field agents, ID registration, and the app's wallet and collections |
-| Your reserve | $9,000 | 6% | Six months of your interest, held in dollars from day one |
+Engines assembled in Jos → affordable tractors and machines → shared through 122 groups and the app → farm services a smallholder can afford → bigger harvests and more savings → more demand for machines. Each turn makes the next machine cheaper to own, and to hire.
 
-Machines are Bennie-built units on ZS1115 engines: about ₦411,000 landed per engine (at ₦1,460 to the dollar) against a ₦475,000 member price.
+## 15. Bennie Agro's impact on society
 
-*As members save more, their savings take over the seed fund, and your principal comes home.*
+- **Young engineers trained**, women among them, on real machines.
+- **Skilled jobs in Jos:** assembly, foundry, operators and field agents.
+- **Money stays home:** machines built here instead of imported whole.
 
-## 7. You've done this before
+## 16. The dream, and where you come in
 
-| Your industrial buildings | The Plateau |
+| Rung | |
 |---|---|
-| You buy the building | Your note pays for the machines and seed |
-| A manufacturer works in it | Farmers work with them |
-| They pay you rent every month | They pay to use them, monthly and at harvest |
+| 5 | **The dream:** every Plateau farmer books a tractor for the day they need it |
+| 4 | Bennie Connect app: Phase 1 from February 2027, funded separately |
+| 3 | Hire and hire purchase through 122 groups |
+| 2 | Tractors, shellers and threshers, built on our engines |
+| **1** | **Engines: imported, assembled and sold by Bennie. Your note goes here.** |
 
-**One honest difference:** your note holds the machines as security rather than owning them outright, and the seed is a one-season loan, not rent. If you would rather own the machines outright and lease them to the cooperative, we can write it that way.
+Your money doesn't go into the app. It goes into the rung that already works and already sells.
 
-## 8. Impact you can count: loans, jobs, livelihoods
+## 17. The request: $200,000 for engines, repaid in 12 months
 
-Counted the way Panda Africa counts. Reported every quarter from the app's own records, and open to a visit in any of the six areas:
-
-- **Loans disbursed:** seed and machine loans, by number and naira value, by group and area.
-- **Jobs:** field agents, hub operators and assemblers, created and sustained.
-- **Livelihoods:** members and their households, starting from about 2,000 farmers in 122 groups.
-- **Harvest and savings:** bags harvested per member, and what members keep saved in the app.
-
-## 9. Currency, said plainly: farmers repay in naira; we carry that risk, not you
-
-The naira lost more than half its dollar value in 2023–24.
-
-**How your dollars are held**
-- In dollars until each purchase, never converted all at once.
-- Six months of your interest kept in dollars throughout.
-- Registered on entry (Certificate of Capital Importation), so interest and principal can legally leave Nigeria.
-- Your note is in dollars, and stays in dollars.
-
-**How the naira side keeps up**
-- Seed credit lasts one season and is repriced every season.
-- Machine prices follow the dollar, because the parts do.
-- Members' savings carry a growing share of the lending.
-- Bennie Agro guarantees the note.
-
-## 10. The first two seasons: one wire, put to work season by season
-
-| When | Step | What happens |
-|---|---|---|
-| Jan–Feb 2027 | Link | Agents register the groups with the longest fee record; hubs set up |
-| Feb–Apr | Equip | Members save their 10%; seed bought; machines tested and sent to hubs |
-| Apr–Sep | Rainy season | The first crop; repayment at harvest through the wallet |
-| From Oct | Dry season | The same fund lends again, to more groups, with more of their own savings in it |
-
-Interest is $1,500 every month from month 1. Principal returns as $75,000 at month 18 and $75,000 at month 24. Most dollars are not converted until seed is bought in March, after the January–February 2027 elections have settled.
-
-## 11. The offer: your note, in fifteen minutes
-
-| Term | |
+| | |
 |---|---|
-| The ask | $150,000, in one wire at signing |
-| What it funds | Seed fund, machines, and the app and agents that link 122 groups (section 6) |
-| Interest | 12% a year, $1,500 paid every month; six months ($9,000) held in reserve, in dollars |
-| Principal | $75,000 at month 18 and $75,000 at month 24, or rolled if you choose |
-| Your place | Senior: repaid before anyone else |
-| Security | Title to every machine, members' savings, group guarantees, Bennie Agro's guarantee |
-| Your effort | Sign once. One wire. A statement every month. |
+| The ask | $200,000 (≈ ₦280M at ₦1,400 to the dollar), one transfer |
+| Interest | 10%: $20,000 over 12 months |
+| Buys | 4 containers of engines, each cycle |
+| How margin is built | 2-in-1 packing saves ₦19M on every 2 containers; supplier SKD kits save ₦6M |
+| One cycle | ₦280M in, ₦68M margin |
+| Two cycles in 12 months | ₦136M margin |
+| Your 10% | ₦28M ($20,000) |
+| **Left to grow Bennie** | **₦108M** |
+| Already ordered | 500 engines, Munich Agro Supplies, ₦500,000 each (₦250M) |
 
-12% is three points above the 9% your own ACDBE note pays. Over 24 months you receive $36,000 in interest.
+## 18. What's in it for you
 
-## 12. How your principal is defended
+- **$1,667 every month:** your 10%, paid monthly in dollars, $20,000 over the year.
+- **Principal back at month 12:** $200,000 returned from engine sales, or rolled into the next cycle if you choose.
+- **Early access privilege rights:** the first right to invest in Bennie Connect before anyone else. No app income is promised yet.
+- **Impact you can count:** reported monthly in Panda Africa's units: engines sold, machines in service, farmers reached, jobs.
+- **How to send it:** a bank wire, or by card straight to the engine supplier through Alibaba Trade Assurance (about 3%, in several payments).
 
-- **Bennie stands behind it:** Bennie Agro guarantees the note with its own business.
-- **Title to the machines:** every machine serial-numbered and pledged to your note until paid off.
-- **Savings before seed:** each member saves 10% of their seed loan in the app before planting.
-- **Group guarantees:** five members vouch for each other, in groups they already pay to belong to.
-- **Interest in reserve:** $9,000, six months of your interest, held in dollars from day one.
-- **You're repaid first:** if a season repays below 85% on time, new lending stops and collections go to you.
-
-You never pledge anything you own to be in this note.
-
-## 13. What could go wrong, and what we do about it
+## 19. What could go wrong, and what we do about it
 
 | Risk | What it means for you | What we do about it |
 |---|---|---|
-| Currency | The naira can fall while farmers repay in naira | Dollars held until spent, seed repriced each season, Bennie's guarantee |
-| A bad harvest | Drought, blight or low prices can hit many members at once | Savings first, group guarantees, two seasons a year, six areas |
-| Lending rules | Co-ops generally lend only to members; outside money may need its own vehicle | A Nigerian lawyer's written opinion before you wire |
-| Seed or machine quality | Bad seed or a bad engine batch hurts farmers and repayment | Certified seed from approved sources; every engine tested before it leaves |
-| The app | Much of the platform is still being built | We need only four parts now: registration, savings, wallet, collections |
+| Slow sales | Engines sell slower than planned | 500 already ordered; buyers beyond farming. One cycle's ₦348M covers your ₦280M and ₦28M interest |
+| Shipping or customs delay | A cycle takes longer than six months | Only one cycle is needed to repay you; the second is margin |
+| Currency | The naira falls while engines sell in naira | Prices set per container; interest paid in dollars; Bennie Agro's guarantee |
+| Quality | A bad batch hurts sales and reputation | Every engine tested before sale, as with the first 117 |
+| Card payment | Fees and disputes if paid by card | Wire preferred; card only to a supplier on Trade Assurance |
 
 If any of these is a dealbreaker for you, we would rather hear it now.
 
-## 14. By their fruits: judge us by the harvest
+## 20. You've done this before: the building and the rent
 
-Diaspora money, machines built in Jos, harvests on the Plateau. Visit the groups before you decide. This is how your Panda Africa partnership began: a first investment, watched closely. There is no closing date. Once you wire, you'll see every repayment, every bag harvested and every naira saved, every month. Tell us what would make this a yes, and what would make it a no.
+| Your building | This note |
+|---|---|
+| You own it, a manufacturer uses it, rent arrives monthly | You fund the engines, Bennie sells them, interest arrives monthly |
+
+- **Backed by Bennie Agro:** its plant, machines and business stand behind the note.
+- **Title to the engines** stays pledged to you until they are sold.
+- **An independent valuation** of the plant, shared before you sign.
+- You never pledge anything you own.
+
+## 21. Tell us what would make this a yes, and what would make it a no
+
+Diaspora money → machines built in Jos → harvests on the Plateau → and back. Visit the plant and the groups before you decide. There is no closing date. Once you send, you'll see every engine sold and every payment, every month.
 
 **Jerry Isaac Mallo**, Founder & CEO, Bennie Agro, Jos, Plateau State
 
@@ -178,10 +205,16 @@ Diaspora money, machines built in Jos, harvests on the Plateau. Visit the groups
 
 ## Internal: to settle before the meeting (not for the investor)
 
-1. **Seed repayment figures.** Seed price per bag, bags per member, expected yield gain over replanted seed, and the fee on seed credit. Without them there is no repayment arithmetic, and she will ask.
-2. **Month-18 cash plan.** How $75,000 of principal is found at month 18, and again at month 24.
-3. **The guarantee.** What Bennie Agro's guarantee is worth: the assets behind it. It replaces the earlier 40% first-loss share, which was stronger.
-4. **Legal.** A written opinion on co-op lending and the note vehicle; the legal form of the guarantee and the pledge over machines; the Certificate of Capital Importation process with the receiving bank.
-5. **Planting calendar.** Confirm rainy-season (April–September) and irrigated dry-season (from October) crops with the groups.
-6. **The co-op list.** Check possible duplicates ("Balka Multi-purpose" appears twice in Mangu; "Futhai Chwai Foh" and "Futra Chwai Foh" in Bokkos), and get each group's consent before sharing contacts.
-7. **Optional structure.** If she prefers to own the machines and lease them back, prepare that version of the contract.
+1. **Engines per cycle.** ₦280M cost + ₦68M margin = ₦348M revenue, which at ₦500,000 per engine is about 696 engines per 4-container cycle (about 174 per container). The first container held 117. Confirm the count, and whether 2-in-1 packing is what raises it.
+2. **Are the savings inside the ₦68M?** Confirm the ₦19M (per 2 containers) and ₦6M (SKD) savings are already counted in the ₦68M margin, not added on top.
+3. **Exchange rate.** The deck uses ₦1,400 to the dollar ($200,000 ≈ ₦280M; $20,000 ≈ ₦28M). Recheck it on the day.
+4. **Monthly interest vs. cash timing.** $1,667 a month from month 1 is paid before the first cycle's sales land. Confirm Bennie can carry that from existing cash flow.
+5. **Munich Agro Supplies order.** Get a signed purchase order from Munich, on their letterhead. The draft proforma invoice (`proforma-invoice-munich-agro-supplies-DRAFT.md`) is only Bennie's side of the paperwork.
+6. **Card route.** Confirm the engine supplier accepts Alibaba Trade Assurance and its per-card limit. Fees are about 2.9–3% (about $5,800–6,000 on $200,000); decide who bears them. She must pay any card balance in full, or it becomes leverage against her principles.
+7. **Building valuation.** Commission an independent valuation of the Jos plant; the deck promises it before signing but quotes no figure.
+8. **Her photo** for the closing slide, with her permission.
+9. **Statistics.** The brief asked for "70% youth" and "80% farmers"; the sourced figures are "over 60% under 30" and "70–80% of about 50 million farmers are smallholders". No farmer-specific transfer percentage was found; the deck uses all-adult mobile money (57%) and NIBSS transfers instead.
+10. **Rice and maize groups.** Counts, if any, before claiming them.
+11. **Legal.** The legal form of Bennie's guarantee and the pledge over engines; the Certificate of Capital Importation with the receiving bank.
+12. **The co-op list.** Check possible duplicates ("Balka Multi-purpose" twice in Mangu; "Futhai Chwai Foh" and "Futra Chwai Foh" in Bokkos). "Kwarpo Sarah Silas" in Jos South reads like a person's name and is left off the on-screen list.
+13. **Flyer.** Replace the old phone number with the new one before printing.
